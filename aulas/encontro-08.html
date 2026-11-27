@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encontro 08 · Revisão geral e o desafio final · Fundamentos do Python I</title>
+<link rel="stylesheet" href="../assets/css/slides.css">
+<link rel="stylesheet" href="../assets/css/encontro.css">
+</head>
+<body data-encontro="8">
+<div class="palco">
+
+<!-- ===================== ABERTURA ===================== -->
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <img class="logo" src="../assets/img/senac.png" alt="Senac">
+  <div class="corpo">
+    <p class="numero">Encontro 08</p>
+    <h1>Revisão geral e o desafio final</h1>
+    <p class="sub">Hoje vamos revisar o curso em exercícios, montar o caixa do dia e começar o desafio final.</p>
+  </div>
+  <img class="python" src="../assets/img/python-logo.svg" alt="">
+  <div class="rodape"><span>Etapa 5 · O sistema de pedidos</span><span>Fundamentos do Python I · Senac Jaraguá do Sul</span></div>
+</section>
+
+<!-- 2 · A ATIVIDADE DE CASA -->
+<section class="slide">
+  <div class="corpo">
+    <h2>A atividade de casa</h2>
+    <div class="miolo">
+      <div class="lado-icone">
+        <div>
+          <p class="intro">Abra o <code>menu_pedido.py</code>, com os três pedidos anotados no comentário do topo.</p>
+          <p class="intro">O professor passa conferindo. Enquanto isso, comece a revisão do próximo slide.</p>
+        </div>
+        <img src="../assets/img/icones/checklist.png" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- ===================== REVISÃO ===================== -->
+
+<!-- 3 · O QUE VIMOS ATÉ AQUI -->
+<section class="slide">
+  <div class="corpo">
+    <h2>O que vimos até aqui</h2>
+    <div class="miolo">
+      <table>
+        <thead><tr><th>Assunto</th><th>Comandos</th></tr></thead>
+        <tbody>
+          <tr><td>Entrada e saída</td><td><code>print</code>, <code>input</code>, f-string com <code>:.2f</code>, aspas triplas</td></tr>
+          <tr><td>Tipos e conversão</td><td><code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>round</code></td></tr>
+          <tr><td>Decisões</td><td><code>if</code>, <code>elif</code>, <code>else</code>, <code>==</code>, <code>&gt;=</code>, <code>and</code>, <code>or</code>, <code>not</code></td></tr>
+          <tr><td>Listas</td><td>índice, <code>append</code>, <code>remove</code>, <code>in</code>, <code>len</code>, <code>sum</code></td></tr>
+          <tr><td>Repetição</td><td><code>for</code>, <code>while</code>, <code>break</code>, <code>continue</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 4 · REVISÃO 1 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">Revisão 1 · 15 minutos</p>
+    <h2>A divisão da conta</h2>
+    <div class="miolo">
+      <ol class="passos">
+        <li>Em <code>conta_mesa.py</code>, peça o total da mesa e quantas pessoas vão dividir.</li>
+        <li>Enquanto o número de pessoas for zero ou menos, mostre <code>Número de pessoas inválido.</code> e pergunte de novo.</li>
+        <li>Pergunte se inclui 10% de serviço (<code>s/n</code>). Guarde os 10% numa constante.</li>
+        <li>Mostre o total e quanto cada pessoa paga, com duas casas.</li>
+        <li>Teste <code>87.50</code>, <code>0</code>, <code>3</code> e <code>s</code>. Confira <code>Total: R$ 96.25</code> e <code>Cada pessoa paga: R$ 32.08</code>.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 5 · CORREÇÃO DA REVISÃO 1 -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Correção: a divisão da conta</h2>
+    <div class="codigo idle compacto">
+      <div class="arquivo">conta_mesa.py</div>
+<pre>TAXA_SERVICO = <span class="num">0.10</span>
+total = <span class="fn">float</span>(<span class="fn">input</span>(<span class="str">"Total da mesa: R$ "</span>))
+pessoas = <span class="fn">int</span>(<span class="fn">input</span>(<span class="str">"Quantas pessoas? "</span>))
+<span class="kw">while</span> pessoas &lt;= <span class="num">0</span>:
+    <span class="fn">print</span>(<span class="str">"Número de pessoas inválido."</span>)
+    pessoas = <span class="fn">int</span>(<span class="fn">input</span>(<span class="str">"Quantas pessoas? "</span>))
+servico = <span class="fn">input</span>(<span class="str">"Incluir 10% de serviço? (s/n) "</span>)
+<span class="kw">if</span> servico == <span class="str">"s"</span>:
+    total = total + total * TAXA_SERVICO
+<span class="fn">print</span>(<span class="str">f"Total: R$ {total:.2f}"</span>)
+<span class="fn">print</span>(<span class="str">f"Cada pessoa paga: R$ {total / pessoas:.2f}"</span>)</pre>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 6 · REVISÃO 2 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">Revisão 2 · 15 minutos</p>
+    <h2>As notas do atendimento</h2>
+    <div class="miolo">
+      <ol class="passos">
+        <li>Em <code>notas.py</code>, comece com a lista <code>[5, 4, 0, 3, 5, 9, 4]</code>. As notas valem de 1 a 5.</li>
+        <li>Percorra a lista com <code>for</code>. Pule as notas fora de 1 a 5 com <code>continue</code>.</li>
+        <li>Conte as notas válidas, some essas notas e conte quantas são 5.</li>
+        <li>Mostre a média com duas casas. Com média 4 ou mais, <code>Atendimento aprovado.</code> Senão, <code>Precisa melhorar.</code></li>
+        <li>Confira <code>Notas válidas: 5</code>, <code>Média: 4.20</code>, <code>Notas 5: 2</code> e <code>Atendimento aprovado.</code></li>
+      </ol>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 7 · CORREÇÃO DA REVISÃO 2 -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Correção: as notas do atendimento</h2>
+    <div class="janelas">
+      <div class="codigo idle compacto">
+        <div class="arquivo">notas.py · o laço</div>
+<pre>notas = [<span class="num">5</span>, <span class="num">4</span>, <span class="num">0</span>, <span class="num">3</span>, <span class="num">5</span>, <span class="num">9</span>, <span class="num">4</span>]
+validas = <span class="num">0</span>
+soma = <span class="num">0</span>
+cinco = <span class="num">0</span>
+<span class="kw">for</span> nota <span class="kw">in</span> notas:
+    <span class="kw">if</span> nota &lt; <span class="num">1</span> <span class="kw">or</span> nota &gt; <span class="num">5</span>:
+        <span class="kw">continue</span>
+    validas = validas + <span class="num">1</span>
+    soma = soma + nota
+    <span class="kw">if</span> nota == <span class="num">5</span>:
+        cinco = cinco + <span class="num">1</span></pre>
+      </div>
+      <div class="codigo idle compacto">
+        <div class="arquivo">notas.py · o resultado, embaixo</div>
+<pre>media = soma / validas
+<span class="fn">print</span>(<span class="str">f"Notas válidas: {validas}"</span>)
+<span class="fn">print</span>(<span class="str">f"Média: {media:.2f}"</span>)
+<span class="fn">print</span>(<span class="str">f"Notas 5: {cinco}"</span>)
+<span class="kw">if</span> media &gt;= <span class="num">4</span>:
+    <span class="fn">print</span>(<span class="str">"Atendimento aprovado."</span>)
+<span class="kw">else</span>:
+    <span class="fn">print</span>(<span class="str">"Precisa melhorar."</span>)</pre>
+      </div>
+    </div>
+    <p class="dica">O <code>continue</code> pula a nota inválida antes de contar e somar.</p>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- ===================== SISTEMA DE REVISÃO: O CAIXA DO DIA ===================== -->
+
+<!-- 8 · O CAIXA DO DIA -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Um sistema com menu: o caixa do dia</h2>
+    <div class="miolo">
+      <div class="lado-icone">
+        <div>
+          <p class="intro">No fim do dia, a lanchonete precisa saber quanto vendeu. Vamos criar <code>caixa.py</code>, que registra cada venda e fecha o caixa.</p>
+          <ul class="lista">
+            <li>Faça as quatro partes na ordem.</li>
+            <li>Execute e confira cada parte antes da próxima.</li>
+            <li>Vamos acompanhar até qual parte cada um chegou.</li>
+          </ul>
+        </div>
+        <img src="../assets/img/icones/caixa.png" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 9 · PARTES 1 E 2 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">O caixa do dia · partes 1 e 2</p>
+    <h2>O menu e as vendas</h2>
+    <div class="miolo">
+      <div class="tarefas">
+        <div class="tarefa"><span class="n">1</span><span class="txt"><b>O menu.</b> Com aspas triplas e <code>while True</code>: 1 Registrar venda, 2 Ver vendas e 0 Fechar o caixa. Opção que não existe mostra <code>Opção inválida.</code> e o menu volta.</span></div>
+        <div class="tarefa"><span class="n">2</span><span class="txt"><b>As vendas.</b> A opção 1 pede o valor, recusa zero ou negativo com <code>Valor inválido.</code> e guarda o valor numa lista. A opção 2 mostra cada venda com duas casas, ou <code>Nenhuma venda ainda.</code></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 10 · PARTES 3 E 4 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">O caixa do dia · partes 3 e 4</p>
+    <h2>O fechamento do caixa</h2>
+    <div class="miolo">
+      <div class="tarefas">
+        <div class="tarefa"><span class="n">3</span><span class="txt"><b>O fechamento.</b> Com 0, sair do menu e mostrar quantas vendas foram, o total do dia e a média por venda. Sem vendas, mostrar <code>Nenhuma venda hoje.</code></span></div>
+        <div class="tarefa"><span class="n">4</span><span class="txt"><b>Bônus.</b> Mostrar a maior venda e comparar o total com a meta do dia, de R$ 100,00: <code>Meta do dia batida!</code> ou quanto faltou.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 11 · CASOS PARA CONFERIR -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Confira com estas vendas</h2>
+    <div class="miolo">
+      <table>
+        <thead><tr><th>O que digitar</th><th>O que tem que aparecer</th></tr></thead>
+        <tbody>
+          <tr><td>Vendas de <code>25.50</code>, <code>40</code> e <code>12.30</code></td><td><code>Vendas: 3</code> e <code>Total do dia: R$ 77.80</code>, com média de <code>R$ 25.93</code></td></tr>
+          <tr><td>Uma venda de <code>-5</code></td><td><code>Valor inválido.</code> e a pergunta de novo</td></tr>
+          <tr><td>Opção <code>7</code> no menu</td><td><code>Opção inválida.</code></td></tr>
+          <tr><td>Bônus, com as mesmas vendas</td><td><code>Maior venda: R$ 40.00</code> e <code>Faltaram R$ 22.20 para a meta.</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- ===================== O DESAFIO FINAL ===================== -->
+
+<!-- 12 · O DESAFIO -->
+<section class="slide">
+  <div class="corpo">
+    <h2>O desafio final</h2>
+    <div class="miolo">
+      <div class="lado-icone">
+        <div>
+          <p class="intro">Você vai criar o sistema de pedidos de um negócio à sua escolha: restaurante, lanchonete, loja de roupas, autopeças, o que quiser.</p>
+          <ul class="lista">
+            <li>O trabalho é individual.</li>
+            <li>Vale tudo o que vimos no curso, e só o que vimos.</li>
+            <li>São duas partes: uma hoje e outra amanhã.</li>
+          </ul>
+        </div>
+        <img src="../assets/img/icones/trofeu-codigo.png" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 13 · REQUISITOS 1 A 4 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">Desafio final · o que o cliente pede</p>
+    <h2>Requisitos 1 a 4</h2>
+    <div class="miolo">
+      <div class="tarefas">
+        <div class="tarefa"><span class="n">1</span><span class="txt"><b>Ver os produtos.</b> Quero um menu com pelo menos 5 produtos e o preço de cada um.</span></div>
+        <div class="tarefa"><span class="n">2</span><span class="txt"><b>Escolher à vontade.</b> Quero escolher quantos produtos quiser, um de cada vez, até fechar o pedido.</span></div>
+        <div class="tarefa"><span class="n">3</span><span class="txt"><b>Não travar.</b> Se eu digitar uma opção que não existe, quero um aviso e o menu de novo.</span></div>
+        <div class="tarefa"><span class="n">4</span><span class="txt"><b>Ver o que escolhi.</b> Os produtos escolhidos ficam guardados numa lista. Ao fechar, quero ver cada um e o total.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 14 · REQUISITOS 5 A 7 -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">Desafio final · o que o cliente pede</p>
+    <h2>Requisitos 5 a 7</h2>
+    <div class="miolo">
+      <div class="tarefas">
+        <div class="tarefa"><span class="n">5</span><span class="txt"><b>Pagar do meu jeito.</b> Quero escolher entre 3 formas de pagamento. Pelo menos uma tem desconto.</span></div>
+        <div class="tarefa"><span class="n">6</span><span class="txt"><b>As regras da casa.</b> A loja tem 2 regras criadas por você, como um combo, frete grátis acima de um valor ou um brinde.</span></div>
+        <div class="tarefa"><span class="n">7</span><span class="txt"><b>O cupom.</b> No fim, quero o cupom: os produtos, o subtotal, cada desconto e o valor a pagar, em reais com duas casas.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 15 · EXEMPLO DE CUPOM -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Um exemplo de cupom</h2>
+    <div class="janelas">
+      <div class="codigo idle shell compacto">
+        <div class="arquivo">Saída de uma loja de roupas</div>
+<pre><span class="saida">===== CUPOM =====</span>
+<span class="saida">Camiseta - R$ 49.90</span>
+<span class="saida">Calça - R$ 119.90</span>
+<span class="saida">Meia - R$ 14.90</span>
+<span class="saida">Subtotal: R$ 184.70</span>
+<span class="saida">Combo camiseta + calça: -R$ 20.00</span>
+<span class="saida">Desconto no pagamento: -R$ 16.47</span>
+<span class="saida">Frete: R$ 15.00</span>
+<span class="saida">TOTAL A PAGAR: R$ 163.23</span></pre>
+      </div>
+      <ul class="lista">
+        <li>Aqui, as duas regras da casa são o combo e o frete, grátis a partir de R$ 200.</li>
+        <li>O pagamento foi no pix, com 10% de desconto.</li>
+        <li>O seu cupom tem o seu negócio, as suas regras e o seu jeito.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 16 · DICA: A LINHA DO CUPOM NA LISTA -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Dica: guardar a linha do cupom na lista</h2>
+    <div class="codigo idle compacto">
+      <div class="arquivo">exemplo do professor · trecho da loja</div>
+<pre>itens = []
+precos = []
+nome = <span class="str">"Camiseta"</span>
+preco = <span class="num">49.90</span>
+itens.append(<span class="str">f"{nome} - R$ {preco:.2f}"</span>)
+precos.append(preco)</pre>
+    </div>
+    <ul class="lista">
+      <li>Na lista <code>itens</code>, cada linha do cupom já fica pronta. No fim, um <code>for</code> mostra todas.</li>
+      <li>Na lista <code>precos</code>, o <code>sum</code> dá o subtotal.</li>
+    </ul>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 17 · AS DUAS PARTES -->
+<section class="slide">
+  <div class="corpo">
+    <h2>A avaliação em duas partes</h2>
+    <div class="miolo">
+      <div class="cartoes n2">
+        <div class="cartao"><img src="../assets/img/icones/calendario-ok.png" alt=""><span class="t">Hoje · parte 1</span><span class="d">Requisitos 1 a 4: o menu, as escolhas, o aviso de opção inválida e o total. Entrega no Teams no fim da aula.</span></div>
+        <div class="cartao"><img src="../assets/img/icones/trofeu-codigo.png" alt=""><span class="t">Amanhã · parte 2</span><span class="d">Requisitos 5 a 7, os casos de teste e a apresentação para o professor. Entrega da versão final no Teams.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 18 · CASOS DE TESTE -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Os seus casos de teste</h2>
+    <div class="miolo">
+      <div class="lado-icone">
+        <ol class="passos">
+          <li>No topo do arquivo, num comentário, escreva três pedidos de teste.</li>
+          <li>Em cada um, anote as opções digitadas e o valor a pagar que tem que sair.</li>
+          <li>Um dos pedidos usa uma opção que não existe no menu.</li>
+          <li>Execute os três e confira se o cupom bate com o comentário.</li>
+        </ol>
+        <img src="../assets/img/icones/livro-certo-errado.png" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 19 · COMO VAI SER AVALIADO -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Como vai ser avaliado</h2>
+    <div class="miolo">
+      <ul class="lista">
+        <li>O programa roda a partir do <code>.py</code> salvo, sem erro, com os seus casos de teste.</li>
+        <li>Cada requisito aparece funcionando.</li>
+        <li>Entrada, processamento e saída, com variáveis, constantes e conversão de tipos.</li>
+        <li>Decisões, listas e laços aplicando as regras do pedido.</li>
+        <li>Nomes em snake_case, constantes em maiúsculas, recuo correto e comentários.</li>
+        <li>Na apresentação, você explica como pensou e mostra onde estão a entrada, o processamento e a saída.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 20 · ENTREGA -->
+<section class="slide">
+  <div class="corpo">
+    <h2>Como entregar</h2>
+    <div class="miolo">
+      <div class="lado-icone">
+        <ol class="passos">
+          <li>Salve o arquivo como <code>pedidos_seunome.py</code>, com o seu nome.</li>
+          <li>Antes de enviar, execute e confira que não aparece nada em vermelho.</li>
+          <li>Hoje, no fim da aula, envie a parte 1 na tarefa do Teams.</li>
+          <li>Amanhã, continue no mesmo arquivo e envie a versão final na tarefa do Teams.</li>
+        </ol>
+        <img src="../assets/img/icones/notebook-codigo.png" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 21 · PARTE 1, AGORA -->
+<section class="slide exercicio">
+  <div class="corpo">
+    <p class="eyebrow">Desafio final · parte 1</p>
+    <h2>Comece o seu sistema</h2>
+    <div class="miolo">
+      <ol class="passos">
+        <li>Escolha o seu negócio e 5 produtos. Guarde os preços em constantes.</li>
+        <li>Monte o menu com aspas triplas e repita com <code>while True</code> até a opção de fechar.</li>
+        <li>Guarde cada produto escolhido numa lista. Opção que não existe mostra um aviso.</li>
+        <li>Ao fechar, mostre os produtos escolhidos e o total, com duas casas.</li>
+        <li>Execute, confira e envie a parte 1 na tarefa do Teams.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+<!-- 22 · RECAPITULAÇÃO -->
+<section class="slide escuro">
+  <div class="corpo">
+    <h2>O que fica de hoje</h2>
+    <ul class="recap">
+      <li>Os exercícios juntaram tudo: entrada, decisões, listas e laços no mesmo programa.</li>
+      <li>O <code>while</code> valida a entrada. O <code>while True</code> com <code>break</code> mantém o menu.</li>
+      <li>Contador e acumulador começam antes do laço.</li>
+      <li>O desafio tem 7 requisitos. Hoje, do 1 ao 4. Amanhã, do 5 ao 7, com os casos de teste.</li>
+      <li>A entrega é o <code>pedidos_seunome.py</code>, na tarefa do Teams.</li>
+    </ul>
+    <p class="proximo"><b>Amanhã, às 9h:</b> a parte 2 do desafio, no mesmo arquivo, e a apresentação para o professor.</p>
+  </div>
+  <div class="rodape"></div>
+</section>
+
+</div>
+<nav class="barra" id="barra"></nav>
+<script src="../assets/js/aulas.js"></script>
+<script src="../assets/js/slides.js"></script>
+</body>
+</html>

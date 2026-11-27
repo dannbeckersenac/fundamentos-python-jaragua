@@ -65,7 +65,8 @@ técnicos; selecionar técnicas e recursos da linguagem.
 
 **Avaliação.** Durante o processo, menções **A**, **PA** e **NA**. No fim, **A** ou **NA**, que viram
 "Concluiu" ou "Não concluiu". O ticket de saída de cada encontro é a evidência para as menções. A
-recuperação acontece em sala, durante o processo, e o encontro 8 é dedicado a ela.
+recuperação acontece em sala, durante o processo. A avaliação final é o desafio dos encontros 8 e 9, em duas partes, e o
+encontro 10 serve de recuperação para quem não atingiu os requisitos.
 
 **Frequência.** Mínimo de 75% das 30 h (22,5 h). Na prática, **no máximo 2 faltas**: a terceira reprova.
 Isso é dito na abertura, no encontro 1.
@@ -87,9 +88,9 @@ guarda só feriados e notas. Nunca escreva data dentro de um slide.
 | 5 | sáb 07/11 | Daniel | 3 · As decisões | fim da Fechando a conta, `round`, f-string, menu com aspas triplas; depois do intervalo, listas sem laço |
 | 6 | sex 13/11 | Daniel | 4 · A repetição | atividade de retomada das listas, continuação das listas e o `for` |
 | 7 | sáb 14/11 | Daniel | 4 · A repetição | `while`, `break`, menu repetitivo, jogo de adivinhar o número |
-| 8 | sex 27/11 | Daniel | 5 · O sistema de pedidos | laboratório e recuperação, sem conteúdo novo |
-| 9 | sáb 28/11 | Daniel | 5 · O sistema de pedidos | bitwise curto e aplicado, início do desafio final |
-| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | conclusão e apresentação do desafio final, encerramento |
+| 8 | sex 27/11 | Daniel | 5 · O sistema de pedidos | revisão geral em exercícios, o caixa do dia, enunciado do desafio final e a parte 1 da avaliação |
+| 9 | sáb 28/11 | Daniel | 5 · O sistema de pedidos | desafio final, parte 2: pagamentos, regras da casa, cupom, casos de teste e apresentação ao professor (avaliação) |
+| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | bitwise curto e aplicado, recuperação do desafio, apresentação dos sistemas, encerramento |
 
 O sábado 21/11 ficou sem aula, emendado ao feriado de 20/11, e os encontros 8 a 10 andaram uma data:
 eram 21/11, 27/11 e 28/11. O encerramento passou para uma sexta, das 19h às 22h.
@@ -189,11 +190,11 @@ familiaridade com o cardápio é o que libera atenção para o conceito novo.
 O exemplo é **do professor**. Rotule o bloco de código como `exemplo do professor · pedido.py` quando
 houver risco de confusão, e mande o aluno fazer o equivalente.
 
-**Desafio final** (encontros 9 e 10): um **sistema de pedidos simples no terminal**, só com o que foi
-visto no curso. É a evidência de conclusão e não precisa ser grande. O enunciado é escrito como
+**Desafio final** (encontros 8 e 9, em duas partes): um **sistema de pedidos simples no terminal**, só com o que foi
+visto até o encontro 7, sem bitwise. É a evidência de conclusão e não precisa ser grande. O enunciado é escrito como
 requisitos de usuário que o aluno interpreta, porque essa é uma habilidade do plano.
 
-**Bitwise** (encontro 9): curto e aplicado. Opções do pedido combinadas num número só ("sem cebola",
+**Bitwise** (encontro 10, no início): curto e aplicado. Opções do pedido combinadas num número só ("sem cebola",
 "extra queijo", "para viagem") e par ou ímpar com `& 1`, ligando ao `%` do encontro 5.
 
 ---
@@ -210,11 +211,11 @@ introduz.
 | 3 | (Diego) `int`, `float`, `str`, `bool` (o `bool` sem exemplo prático); `input` com conversão por `int()` e `float()`, usado bastante; `if`, `elif`, `else` "em parte"; `and` bastante, `or` só comentado com exemplos. **Não confirmado:** `//`, `%`, `**`, constante, fluxograma e 5Qs |
 | 4 | entrada, processamento e saída; constante em MAIÚSCULAS; `True` e `False` em variável, `type()` dando `bool`; `== != > < >= <=`; `or` na prática e `not` (devagar: o Diego avisou que confunde); revisão do `if`/`elif`/`else`, a ordem das condições, o recuo; `=` contra `==`. Atividade única "Fechando a conta", em quatro partes (pedido, combo, pagamento com troco, bônus), com a solução em `docente/solucoes/conta.py` |
 | 5 | `round(valor, 2)` (o gancho: 1 pastel e 1 caldo no pix dá `11.875`, e 2 de cada dá `38.949999999999996`); f-string, primeiro sem e depois com `:.2f`; texto de várias linhas com aspas triplas, para menu; opção do menu comparada como texto (`opcao == "1"`); listas: literal, índice a partir do zero, `IndexError`, `append`, `remove`, `ValueError`, `in` e `not in`, `len`, `sum`, sem laço. Atividade: a lista de compras (`docente/solucoes/compras.py`). **Par ou ímpar com `%` saiu** e ainda não tem lugar |
-| 6 | retomada das listas numa atividade; `for item in lista` percorrendo o pedido; `continue` |
-| 7 | `while`, condição de parada, `break`, menu repetitivo; `import random` e `random.randint` para o jogo de adivinhar |
-| 8 | nada novo: desafios de revisão dos encontros 4 a 7, em níveis de dificuldade |
-| 9 | `&`, `\|`, `bin()`; opções combinadas num número; par ou ímpar com `& 1`; enunciado do desafio final |
-| 10 | nada novo: conclusão e apresentação do desafio |
+| 6 | retomada das listas (a comanda da mesa 5, `docente/solucoes/mesa5.py`); fluxograma da repetição; `for item in lista`, o recuo que decide o que repete; contador e acumulador começando em zero, conferidos contra o `sum`; `if` dentro do `for`; `continue`; erros `SyntaxError: expected ':'`, `IndentationError` e `NameError` do acumulador sem valor inicial. Atividade "Fechando a comanda" (`docente/solucoes/comanda.py`): a turma fez as partes 1 e 2, e a 3 e o bônus ficaram para o aquecimento do 7. Sem `range` nem `enumerate` |
+| 7 | revisão montando o `pedido.py` (cardápio com aspas triplas e as três quantidades); `while` recusando quantidade negativa (zero vale), condição de parada, laço infinito e Ctrl+C (`KeyboardInterrupt`); `for` contra `while`; `while True` com `break` no jogo de adivinhar (`import random`, `random.randint`, `docente/solucoes/adivinha.py`). Atividade "O menu do pedido" (`docente/solucoes/menu_pedido.py`), que a turma termina em casa como AEO |
+| 8 | nada novo: revisão em exercícios combinados (`conta_mesa.py`, `notas.py`), o sistema de revisão "O caixa do dia" (`caixa.py`) e o enunciado do desafio final com tema livre (7 requisitos: 5 produtos, menu repetitivo, opção inválida, lista, 3 pagamentos, 2 regras da casa, cupom). Avaliação em duas partes: requisitos 1 a 4 hoje, 5 a 7 e casos de teste no dia seguinte, entrega na tarefa do Teams. Exemplo do docente em `docente/solucoes/desafio_exemplo.py` |
+| 9 | nada novo: parte 2 do desafio final (requisitos 5 a 7, casos de teste e apresentação ao professor) |
+| 10 | `&`, `\|`, `bin()`; opções combinadas num número; par ou ímpar com `& 1`; recuperação do desafio, apresentação dos sistemas e encerramento |
 
 **Fora do escopo do curso**, nem como extra cobrado: funções com `def`, dicionários, tuplas, arquivos,
 orientação a objetos, `try`/`except`, Git e GitHub, API, front-end e back-end em profundidade,
@@ -303,7 +304,7 @@ Blocos da camada do curso: `.miolo` (centra o conteúdo abaixo do título) · `.
 `.lado-icone.esq` (texto e ícone grande) · `.pergunta` · `.icones.n2` a `.n5` (fileira de ícones com
 `.t` e `.d`) · `.tempo.n4` (linha do tempo com `.ano`) · `.perfil` e `.fotos` · `.lista` (lista simples)
 · `.cartao > img` (cartão branco com ícone) · `.slide.capa` (logo do Senac e do Python) ·
-`.slide.escuro.intervalo`.
+`.slide.escuro.intervalo` · `.fluxograma` (SVG inline de 1152 de largura, com `.caixa`, `.ponta`, `.decisao`, `.seta` e `.rotulo`; modelo nos encontros 6 e 7).
 
 **Código aparece como no IDLE**: `.codigo.idle`, com o `.arquivo` virando a barra de título da janela
 (`ola.py`, `IDLE Shell`) e as cores do tema IDLE Classic (`kw` laranja, `fn` roxo, `str` verde, `com`
@@ -432,7 +433,7 @@ topo do `.rodape`, com `flex-shrink: 0` forçado nos filhos. Mire em pelo menos 
 Herdado da UC4 e sem uso por enquanto. Um `.acoes` com `.btn data-copiar="../prompts/arquivo.md"`
 busca o arquivo, descarta o que vem antes da primeira linha de três hifens e copia o resto. Um
 `<a class="btn" href="..." download="NOME.md">` baixa o arquivo. Pode servir para entregar o enunciado
-do desafio final ou a lista de desafios do encontro 8 como arquivo.
+do desafio final ou a lista de atividades extras do encontro 10 como arquivo.
 
 ---
 

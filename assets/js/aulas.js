@@ -51,15 +51,15 @@ window.ENCONTROS = [
   { n:  7, data: "2026-11-14", etapa: 4, docente: "daniel", pronto: true,
     titulo: "O laço while, o break e o menu repetitivo",
     foco: "while, break, menu repetitivo, jogo de adivinhar o número" },
-  { n:  8, data: "2026-11-27", etapa: 5, docente: "daniel", pronto: false, recuperacao: true,
-    titulo: "Laboratório e recuperação",
-    foco: "sem conteúdo novo: desafios de revisão dos encontros 4 a 7, em níveis" },
-  { n:  9, data: "2026-11-28", etapa: 5, docente: "daniel", pronto: false,
-    titulo: "Operações bitwise e o início do desafio final",
-    foco: "bitwise curto e aplicado, enunciado do sistema de pedidos no terminal" },
-  { n: 10, data: "2026-12-04", etapa: 5, docente: "daniel", pronto: false, avaliacao: true,
-    titulo: "Desafio final: conclusão, apresentação e encerramento",
-    foco: "conclusão e apresentação do sistema de pedidos, encerramento do curso" }
+  { n:  8, data: "2026-11-27", etapa: 5, docente: "daniel", pronto: true, avaliacao: true,
+    titulo: "Revisão geral e o desafio final",
+    foco: "revisão com exercícios combinados, o caixa do dia com menu, enunciado e critérios do desafio final e a parte 1 da avaliação" },
+  { n:  9, data: "2026-11-28", etapa: 5, docente: "daniel", pronto: false, avaliacao: true,
+    titulo: "Desafio final, parte 2: o cupom e os casos de teste",
+    foco: "sem conteúdo novo: formas de pagamento, regras da casa, cupom final, casos de teste e apresentação do sistema ao professor" },
+  { n: 10, data: "2026-12-04", etapa: 5, docente: "daniel", pronto: false, recuperacao: true,
+    titulo: "Bitwise, apresentação do sistema de pedidos e encerramento",
+    foco: "bitwise curto e aplicado, recuperação do desafio final, apresentação dos sistemas e encerramento do curso" }
 ];
 
 /* etapas: o agrupamento pedagógico do curso, com a pergunta que cada uma responde.

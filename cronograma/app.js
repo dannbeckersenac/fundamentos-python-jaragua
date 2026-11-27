@@ -298,7 +298,7 @@ function cartaoMarcos(titulo, itens) {
 
 cartaoMarcos("Recuperação e avaliação", aulas.filter(a => a.aval).map(a => ({
   data: diaMes(a.data), chave: a.chave, titulo: `Encontro ${a.n}`,
-  sub: a.avaliacao ? "desafio final e encerramento" : "laboratório e recuperação"
+  sub: a.avaliacao ? (a.n === 8 ? "desafio final, parte 1" : "desafio final, parte 2") : "bitwise, recuperação e apresentação"
 })));
 
 cartaoMarcos("Encontros com o professor Diego Guerra", aulas.filter(outroDocente).map(a => ({
