@@ -90,7 +90,7 @@ guarda só feriados e notas. Nunca escreva data dentro de um slide.
 | 7 | sáb 14/11 | Daniel | 4 · A repetição | `while`, `break`, menu repetitivo, jogo de adivinhar o número |
 | 8 | sex 27/11 | Daniel | 5 · O sistema de pedidos | revisão geral em exercícios, o caixa do dia, enunciado do desafio final e a parte 1 da avaliação |
 | 9 | sáb 28/11 | Daniel | 5 · O sistema de pedidos | desafio final, parte 2: parte 1 até 10h30, parte 2 até 12h; entrega no Teams até quinta-feira 23h59, correção na sexta (avaliação) |
-| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | recuperação com apoio ao aluno a partir da correção, bitwise curto, encerramento. Sem apresentação |
+| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | bitwise curto no começo; depois recuperação com apoio ao aluno a partir da correção; encerramento. Sem apresentação |
 
 O sábado 21/11 ficou sem aula, emendado ao feriado de 20/11, e os encontros 8 a 10 andaram uma data:
 eram 21/11, 27/11 e 28/11. O encerramento passou para uma sexta, das 19h às 22h.
@@ -194,7 +194,7 @@ houver risco de confusão, e mande o aluno fazer o equivalente.
 visto até o encontro 7, sem bitwise. É a evidência de conclusão e não precisa ser grande. O enunciado é escrito como
 requisitos de usuário que o aluno interpreta, porque essa é uma habilidade do plano.
 
-**Bitwise** (encontro 10, no início): curto e aplicado. Opções do pedido combinadas num número só ("sem cebola",
+**Bitwise** (encontro 10, uma parte pequena no começo, antes da recuperação): curto e aplicado. Opções do pedido combinadas num número só ("sem cebola",
 "extra queijo", "para viagem") e par ou ímpar com `& 1`, ligando ao `%` do encontro 5.
 
 ---
