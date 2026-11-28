@@ -54,7 +54,7 @@ window.ENCONTROS = [
   { n:  8, data: "2026-11-27", etapa: 5, docente: "daniel", pronto: true, avaliacao: true,
     titulo: "Revisão geral e o desafio final",
     foco: "revisão com exercícios combinados, o caixa do dia com menu, enunciado e critérios do desafio final e a parte 1 da avaliação" },
-  { n:  9, data: "2026-11-28", etapa: 5, docente: "daniel", pronto: false, avaliacao: true,
+  { n:  9, data: "2026-11-28", etapa: 5, docente: "daniel", pronto: true, avaliacao: true,
     titulo: "Desafio final, parte 2: o cupom e os casos de teste",
     foco: "sem conteúdo novo: formas de pagamento, regras da casa, cupom final, casos de teste e apresentação do sistema ao professor" },
   { n: 10, data: "2026-12-04", etapa: 5, docente: "daniel", pronto: false, recuperacao: true,
