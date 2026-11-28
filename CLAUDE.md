@@ -89,8 +89,8 @@ guarda só feriados e notas. Nunca escreva data dentro de um slide.
 | 6 | sex 13/11 | Daniel | 4 · A repetição | atividade de retomada das listas, continuação das listas e o `for` |
 | 7 | sáb 14/11 | Daniel | 4 · A repetição | `while`, `break`, menu repetitivo, jogo de adivinhar o número |
 | 8 | sex 27/11 | Daniel | 5 · O sistema de pedidos | revisão geral em exercícios, o caixa do dia, enunciado do desafio final e a parte 1 da avaliação |
-| 9 | sáb 28/11 | Daniel | 5 · O sistema de pedidos | desafio final, parte 2: pagamentos, regras da casa, cupom, casos de teste e apresentação ao professor (avaliação) |
-| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | bitwise curto e aplicado, recuperação do desafio, apresentação dos sistemas, encerramento |
+| 9 | sáb 28/11 | Daniel | 5 · O sistema de pedidos | desafio final, parte 2: parte 1 até 10h30, parte 2 até 12h; entrega no Teams até quinta-feira 23h59, correção na sexta (avaliação) |
+| 10 | sex 04/12 | Daniel | 5 · O sistema de pedidos | recuperação com apoio ao aluno a partir da correção, bitwise curto, encerramento. Sem apresentação |
 
 O sábado 21/11 ficou sem aula, emendado ao feriado de 20/11, e os encontros 8 a 10 andaram uma data:
 eram 21/11, 27/11 e 28/11. O encerramento passou para uma sexta, das 19h às 22h.
@@ -214,8 +214,8 @@ introduz.
 | 6 | retomada das listas (a comanda da mesa 5, `docente/solucoes/mesa5.py`); fluxograma da repetição; `for item in lista`, o recuo que decide o que repete; contador e acumulador começando em zero, conferidos contra o `sum`; `if` dentro do `for`; `continue`; erros `SyntaxError: expected ':'`, `IndentationError` e `NameError` do acumulador sem valor inicial. Atividade "Fechando a comanda" (`docente/solucoes/comanda.py`): a turma fez as partes 1 e 2, e a 3 e o bônus ficaram para o aquecimento do 7. Sem `range` nem `enumerate` |
 | 7 | revisão montando o `pedido.py` (cardápio com aspas triplas e as três quantidades); `while` recusando quantidade negativa (zero vale), condição de parada, laço infinito e Ctrl+C (`KeyboardInterrupt`); `for` contra `while`; `while True` com `break` no jogo de adivinhar (`import random`, `random.randint`, `docente/solucoes/adivinha.py`). Atividade "O menu do pedido" (`docente/solucoes/menu_pedido.py`), que a turma termina em casa como AEO |
 | 8 | nada novo: revisão em exercícios combinados (`conta_mesa.py`, `notas.py`), o sistema de revisão "O caixa do dia" (`caixa.py`) e o enunciado do desafio final com tema livre (7 requisitos: 5 produtos, menu repetitivo, opção inválida, lista, 3 pagamentos, 2 regras da casa, cupom). Avaliação em duas partes: requisitos 1 a 4 hoje, 5 a 7 e casos de teste no dia seguinte, entrega na tarefa do Teams. Exemplo do docente em `docente/solucoes/desafio_exemplo.py` |
-| 9 | nada novo: parte 2 do desafio final (requisitos 5 a 7, casos de teste e apresentação ao professor) |
-| 10 | `&`, `\|`, `bin()`; opções combinadas num número; par ou ímpar com `& 1`; recuperação do desafio, apresentação dos sistemas e encerramento |
+| 9 | nada novo: parte 2 do desafio final (requisitos 5 a 7 e casos de teste). Sem apresentação ao professor: a entrega no Teams vai até quinta-feira, 23h59, e o docente corrige na sexta |
+| 10 | `&`, `\|`, `bin()`; opções combinadas num número; par ou ímpar com `& 1`; recuperação do desafio (cada aluno corrige o que faltou, com apoio do docente) e encerramento |
 
 **Fora do escopo do curso**, nem como extra cobrado: funções com `def`, dicionários, tuplas, arquivos,
 orientação a objetos, `try`/`except`, Git e GitHub, API, front-end e back-end em profundidade,

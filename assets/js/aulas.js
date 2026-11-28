@@ -56,10 +56,10 @@ window.ENCONTROS = [
     foco: "revisão com exercícios combinados, o caixa do dia com menu, enunciado e critérios do desafio final e a parte 1 da avaliação" },
   { n:  9, data: "2026-11-28", etapa: 5, docente: "daniel", pronto: true, avaliacao: true,
     titulo: "Desafio final, parte 2: o cupom e os casos de teste",
-    foco: "sem conteúdo novo: formas de pagamento, regras da casa, cupom final, casos de teste e apresentação do sistema ao professor" },
+    foco: "sem conteúdo novo: parte 1 até 10h30, parte 2 até 12h (pagamento, regras da casa, cupom e casos de teste); entrega no Teams até quinta-feira, 23h59" },
   { n: 10, data: "2026-12-04", etapa: 5, docente: "daniel", pronto: false, recuperacao: true,
-    titulo: "Bitwise, apresentação do sistema de pedidos e encerramento",
-    foco: "bitwise curto e aplicado, recuperação do desafio final, apresentação dos sistemas e encerramento do curso" }
+    titulo: "Recuperação do desafio final e encerramento",
+    foco: "a partir da correção, cada aluno ajusta o que faltou ou ficou errado no sistema de pedidos, com apoio do professor; bitwise curto; encerramento do curso" }
 ];
 
 /* etapas: o agrupamento pedagógico do curso, com a pergunta que cada uma responde.
